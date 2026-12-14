@@ -43,7 +43,7 @@
 		"express-rate-limit": "^6.6.0",
 		"helmet": "^6.0.0",
 		"jsonwebtoken": "^9.0.0",
-		"mongoose": "^8.24.10",
+		"mongoose": "^9.13.4",
 		"sharp": "^0.35.5",
 		"socket.io": "^4.8.0"
 	}
